@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyWeb</h2>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to My Landing Page</h1>
+            <p>Create beautiful and responsive web designs with clean code.</p>
+            <a href="#contact" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            This webpage is designed to demonstrate a simple and clean responsive landing page layout 
+            using HTML, CSS, and JavaScript.
+        </p>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+            <div class="service-box">
+                <h3>Web Design</h3>
+                <p>Modern and clean user interface designs.</p>
+            </div>
+            <div class="service-box">
+                <h3>Web Development</h3>
+                <p>Responsive and functional website development.</p>
+            </div>
+            <div class="service-box">
+                <h3>Support</h3>
+                <p>24/7 customer and technical support available.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Feel free to reach out for projects or collaborations.</p>
+        <a href="mailto:example@gmail.com" class="btn">Email Us</a>
+    </section>
+
+    <footer>
+        <p>© 2025 MyWeb | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
